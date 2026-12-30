@@ -18,12 +18,11 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.Toast;
 
-import androidx.activity.OnBackPressedCallback;
-import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public final class MainActivity extends AppCompatActivity {
+public final class MainActivity extends android.app.Activity {
     private static final String HOME = "https://royalegyptgroup-vy7.pages.dev/?source=android-native";
     private static final String SITE_HOST = "royalegyptgroup-vy7.pages.dev";
     private WebView webView;
@@ -39,7 +38,7 @@ public final class MainActivity extends AppCompatActivity {
         webView.setBackgroundColor(android.graphics.Color.rgb(9, 10, 11));
         setContentView(webView);
         ViewCompat.setOnApplyWindowInsetsListener(webView, (view, insets) -> {
-            android.graphics.Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars()).toPlatformInsets();
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             view.setPadding(bars.left, bars.top, bars.right, bars.bottom);
             return insets;
         });
@@ -62,13 +61,6 @@ public final class MainActivity extends AppCompatActivity {
             @Override
             public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
                 callback.invoke(origin, false, false);
-            }
-        });
-
-        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
-            @Override public void handleOnBackPressed() {
-                if (webView.canGoBack()) webView.goBack();
-                else finish();
             }
         });
 
@@ -120,6 +112,12 @@ public final class MainActivity extends AppCompatActivity {
                 view.loadUrl(HOME);
             }
         }
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (webView != null && webView.canGoBack()) webView.goBack();
+        else super.onBackPressed();
     }
 
     @Override
