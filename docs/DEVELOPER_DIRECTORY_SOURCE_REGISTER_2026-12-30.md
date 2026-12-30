@@ -42,3 +42,8 @@ This register supports the public developer directory. It is a discovery and sou
 ## Source notes
 
 The company links above were checked against the companies' own published websites. Regional labels in the directory are discovery filters, not a guarantee that every company currently has inventory in every named location. The directory intentionally omits unit availability, prices, delivery promises, licensing conclusions and investment claims.
+
+| ORA Developers | https://www.ora-egypt.com/ | ZED East, ZED Sheikh Zayed, Silversands and Solana in Egypt | Official company contact site reviewed |
+| Madinet Masr | https://madinetmasr.com/en | Urban communities and mixed-use developments in Egypt | Official company website reviewed |
+
+Palm Hills official website reference: https://www.palmhillsdevelopments.com/en-us/about-us. The directory link was corrected to the company's official domain after cross-checking its official company and investor-relations references.
