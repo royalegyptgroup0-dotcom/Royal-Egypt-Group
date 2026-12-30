@@ -29,9 +29,6 @@ This register supports the public developer directory. It is a discovery and sou
 
 | Developer | Official source | Publicly stated footprint / project evidence | Review status |
 |---|---|---|---|
-| SODIC | https://www.sodic.com/ | West Cairo, East Cairo and North Coast | Official website reviewed |
-| La Vista Developments | https://www.la-vista-development.com/ | New Cairo, New Capital, 6 October, North Coast and Ain Sokhna | Official website reviewed |
-| Palm Hills Developments | https://www.palmhillsdevelopments.com/en-us/about-us | East and West Cairo, Alexandria, North Coast and Red Sea | Official website reviewed |
 | Reedy Developments | https://reedygroup.com/ | New Cairo and North Coast; Azzar, Reedy City and Reedy Coast | Official website reviewed |
 | Wadi Degla Developments | https://wadidegladevelopments.com/ | Cairo, October, Upper Egypt, North Coast and Red Sea | Official website reviewed |
 | LMD | https://www.lmd.com.eg/en | Egypt and international markets; New Cairo and Sheikh Zayed destinations | Official website reviewed |
@@ -51,3 +48,16 @@ The company links above were checked against the companies' own published websit
 | Madinet Masr | https://madinetmasr.com/en | Urban communities and mixed-use developments in Egypt | Official company website reviewed |
 
 Palm Hills official website reference: https://www.palmhillsdevelopments.com/en-us/about-us. The directory link was corrected to the company's official domain after cross-checking its official company and investor-relations references.
+
+
+## Additional verified entries after duplicate review
+
+| Developer | Official source | Publicly stated footprint / project evidence | Review status |
+|---|---|---|---|
+| New Plan Developments | https://newplandevelopments.com/ | New Cairo, New Capital and Port Said; Amara, Serrano, Atika and Éclat | Official website reviewed |
+| ARCO Developments | https://arcoegypt.com/en-us/arco/about/about | Residential, commercial and resort developments in Egypt | Official company page cross-checked with its LinkedIn company profile |
+| Misr Italia Properties | https://www.misritaliaproperties.com/ | Il Bosco, Vinci, Kai Sokhna and Solare | Official website cross-checked with company visitor portal and UN Global Compact profile |
+
+## Duplicate-control note
+
+The existing SODIC, La Vista Developments and Palm Hills Developments cards were retained in their original positions. Duplicate cards from the expansion batch were removed. The directory total is 28 distinct developer entries.
