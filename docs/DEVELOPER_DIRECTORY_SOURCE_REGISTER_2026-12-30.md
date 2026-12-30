@@ -23,3 +23,22 @@ This register supports the public developer directory. It is a discovery and sou
 - Recheck official links and project portfolios before major updates. Record the review date.
 - Add developers operating elsewhere in Egypt and international developers active in Egypt in later verified batches; this snapshot prioritizes the Red Sea market and is not an exhaustive national census.
 - The public directory must retain its non-endorsement and independent-verification notice.
+
+
+## Additional Egypt-wide developers added on 30 December 2026
+
+| Developer | Official source | Publicly stated footprint / project evidence | Review status |
+|---|---|---|---|
+| SODIC | https://www.sodic.com/ | West Cairo, East Cairo and North Coast | Official website reviewed |
+| La Vista Developments | https://www.la-vista-development.com/ | New Cairo, New Capital, 6 October, North Coast and Ain Sokhna | Official website reviewed |
+| Palm Hills Developments | https://palmhills-group.com/ | East and West Cairo, Alexandria, North Coast and Red Sea | Official website reviewed |
+| Reedy Developments | https://reedygroup.com/ | New Cairo and North Coast; Azzar, Reedy City and Reedy Coast | Official website reviewed |
+| Wadi Degla Developments | https://wadidegladevelopments.com/ | Cairo, October, Upper Egypt, North Coast and Red Sea | Official website reviewed |
+| LMD | https://www.lmd.com.eg/en | Egypt and international markets; New Cairo and Sheikh Zayed destinations | Official website reviewed |
+| AlMarasem Development | https://www.almarasemdevelopment.com/ | Fifth Square, Mar Ville and Mar Bay | Official website reviewed |
+| AlKarma Developments | https://www.alkarmadevelopments.com/ | West Cairo, Sheikh Zayed and New Zayed | Official website reviewed |
+| Marakez | https://www.marakez.net/ | Mixed-use destinations including District 5 and Shams Soma | Official website reviewed |
+
+## Source notes
+
+The company links above were checked against the companies' own published websites. Regional labels in the directory are discovery filters, not a guarantee that every company currently has inventory in every named location. The directory intentionally omits unit availability, prices, delivery promises, licensing conclusions and investment claims.
