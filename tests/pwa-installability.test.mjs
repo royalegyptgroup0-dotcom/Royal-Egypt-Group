@@ -17,7 +17,7 @@ test("PWA manifest identifies the official standalone app", () => {
 });
 
 test("service worker never intercepts API or private admin routes", () => {
-  assert.match(worker, /PRIVATE_PREFIXES\s*=\s*\["\/api\/","\/admin-","\/notes\/"]/);
+  assert.match(worker, /PRIVATE_PREFIXES\s*=\s*\["\/api\/\",\s*"\/admin-",\s*"\/notes\/"]/);
   assert.match(worker, /if \(PRIVATE_PREFIXES\.some\(prefix => url\.pathname\.startsWith\(prefix\)\)\) return/);
   assert.match(worker, /if \(request\.mode === "navigate"\)/);
   assert.doesNotMatch(worker, /cache\.put\(request, response\.clone\(\)\)[\s\S]{0,80}api/);
