@@ -16,7 +16,7 @@
 - Artifact: `royal-egypt-android-preview-apk`, GitHub artifact ID `18272846514`, 2,201,098-byte ZIP, expires 2027-01-13.
 - Extracted APK SHA-256: `2fe62cdd1444bc7efd484c95b19cbc9d8211b15af5d1ba45a5baf94ab9baa9d6`.
 - The artifact is a debug preview APK for internal device testing only. It is not a Play Store release or a stable public download.
-- A debug preview APK is for internal device testing only. It is not a Play Store release or a stable public download.
+- **USER-REPORTED (2026-12-30):** The user reports that the APK was downloaded, installed and launched successfully on their Motorola Moto G35 5G running Android 15. This confirms the initial install/launch check by user report only; it does not verify navigation, integrations, offline recovery or release signing.
 
 ## Product parity and retained limits
 The native wrapper displays the existing website rather than duplicating product logic. It therefore inherits the live website's current capabilities and limits:
@@ -29,8 +29,8 @@ The native wrapper displays the existing website rather than duplicating product
 
 ## Release gates
 Do not advertise a native APK download until all of the following are verified:
-1. Android CI successfully builds the APK. **Verified** by run `52826710802`.
-2. The APK installs and launches on Android 15, including Motorola Moto G35 5G.
+1. Android CI successfully builds the APK. **VERIFIED** by run `52826710802`.
+2. APK installs and launches on Android 15, including Motorola Moto G35 5G. **USER-REPORTED** on 2026-12-30; broader independent verification remains pending.
 3. Navigation, Arabic layout, forms, maps, tel, mail and WhatsApp links are physically tested.
 4. Network loss and recovery are tested.
 5. A stable release signing identity is created and protected outside the repository.
