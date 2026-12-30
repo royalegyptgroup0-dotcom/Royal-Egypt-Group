@@ -40,7 +40,7 @@
 <header class="site-header"><div class="wrap nav">
 <a class="brand" href="/" aria-label="Royal Egypt Group"><img src="/royal-logo.jpg" alt="Royal Egypt Group logo"><span class="brand-copy"><strong>ROYAL EGYPT</strong><small>BUILD · INVEST · GROW</small></span></a>
 <nav class="nav-links"><a href="/">Home</a><a href="/properties">Real Estate</a><a href="/developers">Developers</a><a href="/coffee">Coffee</a><a href="/transportation">Transportation</a><a href="/#contact">Contact</a></nav>
-<div class="nav-actions"><a class="btn btn-small" href="/#contact">Get in Touch</a></div>
+<div class="nav-actions"><a class="btn btn-small" href="/#contact">Get in Touch</a><button class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button></div>
 </div></header>
 <main>
 <section class="profile-hero"><div class="wrap">
@@ -95,4 +95,5 @@
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><span>© <span id="year"></span> Royal Egypt Group · BUILD · INVEST · GROW</span><div class="footer-links"><a href="/">Home</a><a href="/properties">Real Estate</a><a href="/#contact">Contact</a></div></div></footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+<script>const menuButton=document.querySelector(".menu-btn"),siteNav=document.querySelector(".nav-links");if(menuButton&&siteNav){menuButton.addEventListener("click",()=>{const open=siteNav.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));});siteNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{siteNav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");}));}</script>
 </body></html>
