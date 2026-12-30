@@ -7,12 +7,15 @@
 - The PWA is installable from Android Chrome; it is not a standalone APK.
 
 ## Native Android preview
-- A separate native WebView wrapper is being prepared on branch `feat/android-native-wrapper-preview-2026-12-30`.
+- A separate native WebView wrapper is implemented on branch `feat/android-native-wrapper-preview-2026-12-30` (PR #90, still draft and not merged).
 - The wrapper loads only `https://royalegyptgroup-vy7.pages.dev` as first-party content.
 - HTTPS-only, mixed content disabled, local file/content access disabled, third-party cookies disabled.
 - External phone, email, maps and messaging links are handed to Android.
 - Geolocation and WebView runtime permissions are denied by default.
-- The Android CI workflow is intended to build a debug preview APK and retain it as a GitHub Actions artifact for 14 days.
+- Android CI build succeeded on 2026-12-30: run `52826710802`, commit `a6d6e948aa2e159ebe021f8205a0b66f302c01cb`; all eight build/upload steps passed.
+- Artifact: `royal-egypt-android-preview-apk`, GitHub artifact ID `18272846514`, 2,201,098-byte ZIP, expires 2027-01-13.
+- Extracted APK SHA-256: `2fe62cdd1444bc7efd484c95b19cbc9d8211b15af5d1ba45a5baf94ab9baa9d6`.
+- The artifact is a debug preview APK for internal device testing only. It is not a Play Store release or a stable public download.
 - A debug preview APK is for internal device testing only. It is not a Play Store release or a stable public download.
 
 ## Product parity and retained limits
@@ -26,7 +29,7 @@ The native wrapper displays the existing website rather than duplicating product
 
 ## Release gates
 Do not advertise a native APK download until all of the following are verified:
-1. Android CI successfully builds the APK.
+1. Android CI successfully builds the APK. **Verified** by run `52826710802`.
 2. The APK installs and launches on Android 15, including Motorola Moto G35 5G.
 3. Navigation, Arabic layout, forms, maps, tel, mail and WhatsApp links are physically tested.
 4. Network loss and recovery are tested.
