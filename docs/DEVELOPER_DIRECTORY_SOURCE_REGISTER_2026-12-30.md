@@ -31,7 +31,7 @@ This register supports the public developer directory. It is a discovery and sou
 |---|---|---|---|
 | SODIC | https://www.sodic.com/ | West Cairo, East Cairo and North Coast | Official website reviewed |
 | La Vista Developments | https://www.la-vista-development.com/ | New Cairo, New Capital, 6 October, North Coast and Ain Sokhna | Official website reviewed |
-| Palm Hills Developments | https://palmhills-group.com/ | East and West Cairo, Alexandria, North Coast and Red Sea | Official website reviewed |
+| Palm Hills Developments | https://www.palmhillsdevelopments.com/en-us/about-us | East and West Cairo, Alexandria, North Coast and Red Sea | Official website reviewed |
 | Reedy Developments | https://reedygroup.com/ | New Cairo and North Coast; Azzar, Reedy City and Reedy Coast | Official website reviewed |
 | Wadi Degla Developments | https://wadidegladevelopments.com/ | Cairo, October, Upper Egypt, North Coast and Red Sea | Official website reviewed |
 | LMD | https://www.lmd.com.eg/en | Egypt and international markets; New Cairo and Sheikh Zayed destinations | Official website reviewed |
@@ -43,6 +43,10 @@ This register supports the public developer directory. It is a discovery and sou
 
 The company links above were checked against the companies' own published websites. Regional labels in the directory are discovery filters, not a guarantee that every company currently has inventory in every named location. The directory intentionally omits unit availability, prices, delivery promises, licensing conclusions and investment claims.
 
+## Additional entries added after official-domain cross-check
+
+| Developer | Official source | Publicly stated footprint / project evidence | Review status |
+|---|---|---|---|
 | ORA Developers | https://www.ora-egypt.com/ | ZED East, ZED Sheikh Zayed, Silversands and Solana in Egypt | Official company contact site reviewed |
 | Madinet Masr | https://madinetmasr.com/en | Urban communities and mixed-use developments in Egypt | Official company website reviewed |
 
