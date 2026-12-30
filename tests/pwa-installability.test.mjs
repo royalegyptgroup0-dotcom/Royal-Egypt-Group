@@ -23,10 +23,13 @@ test("service worker never intercepts API or private admin routes", () => {
   assert.doesNotMatch(worker, /cache\.put\(request, response\.clone\(\)\)[\s\S]{0,80}api/);
 });
 
-test("homepage and install page expose the PWA installation route", () => {
+test("homepage and multilingual install page expose the PWA installation route", () => {
   assert.match(home, /rel="manifest" href="\/manifest\.webmanifest"/);
   assert.match(home, /href="\/app\.html"/);
   assert.match(app, /beforeinstallprompt/);
   assert.match(app, /serviceWorker\.register\("\/service-worker\.js"\)/);
   assert.match(app, /ليس ملف APK مستقلًا/);
+  assert.match(app, /English/);
+  assert.match(app, /Русский/);
+  assert.match(app, /setLanguage\(next\)/);
 });
