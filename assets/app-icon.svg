@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="112" fill="#090a0b"/>
+<rect x="22" y="22" width="468" height="468" rx="96" fill="none" stroke="#d6b36a" stroke-width="12"/>
+<path d="M112 190 170 246 222 150 256 225 310 150 342 246 400 190 375 330H137Z" fill="#d6b36a"/>
+<path d="M142 356H370" stroke="#f4e5c1" stroke-width="14" stroke-linecap="round"/>
+<text x="256" y="412" fill="#f4e5c1" font-family="Arial,sans-serif" font-size="34" font-weight="700" text-anchor="middle">ROYAL EGYPT</text>
+</svg>

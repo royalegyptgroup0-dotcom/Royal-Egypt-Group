@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090a0b"><meta name="description" content="ثبّت تطبيق Royal Egypt Group على هاتف Android للوصول إلى خدمات المجموعة.">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/assets/app-icon.svg" type="image/svg+xml">
+<title>تطبيق Royal Egypt Group | التثبيت على Android</title>
+<style>
+:root{color-scheme:dark;--gold:#d6b36a;--bg:#090a0b;--panel:#141a22}*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#3b2e19 0,#090a0b 55%);color:#f7f1e5;font-family:Arial,Tahoma,sans-serif;min-height:100vh}
+.wrap{width:min(920px,calc(100% - 32px));margin:auto}.top{padding:20px 0}.brand{display:flex;align-items:center;gap:12px;color:#e5c783;text-decoration:none;font-weight:800}.brand img{width:48px;height:48px}
+.hero{padding:50px 0 32px;text-align:center}.hero img{width:112px;height:112px}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px}.hero h1{font-size:clamp(30px,6vw,52px);margin:18px 0 12px}.hero p{max-width:680px;margin:0 auto;color:#d5d5d5;line-height:2}
+.panel{background:var(--panel);border:1px solid #8b7146;border-radius:22px;padding:26px;margin:20px 0}.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}.feature{padding:15px;border:1px solid #ffffff1c;border-radius:12px;background:#0c1118}.feature b{color:var(--gold);display:block;margin-bottom:7px}.feature span{color:#ccc;font-size:14px;line-height:1.7}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:10px;padding:14px 20px;background:var(--gold);color:#111;text-decoration:none;font-weight:800;cursor:pointer;font-size:15px}.btn.secondary{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.notice{padding:14px;border-radius:12px;background:#2a2114;color:#f1dba8;line-height:1.8;font-size:14px}.muted{color:#aaa;font-size:13px;line-height:1.8}.status{min-height:24px;color:var(--gold);margin-top:12px}
+ol{line-height:2;color:#ddd;padding-inline-start:24px}footer{padding:24px 0 40px;color:#aaa;text-align:center}footer a{color:var(--gold)}
+@media(max-width:560px){.features{grid-template-columns:1fr}.hero{padding-top:34px}.panel{padding:20px}}
+</style>
+</head>
+<body>
+<header class="wrap top"><a class="brand" href="/"><img src="/assets/app-icon.svg" alt=""><span>ROYAL EGYPT GROUP</span></a></header>
+<main class="wrap">
+<section class="hero"><img src="/assets/app-icon.svg" alt="Royal Egypt Group"><div class="eyebrow">BUILD · INVEST · GROW</div><h1>رويال إيجيبت على هاتفك</h1><p>ثبّت تجربة Royal Egypt Group كتطبيق على Android. ستستخدم نفس الموقع الرسمي ونفس الوظائف والتحديثات، من غير نسخة بيانات منفصلة أو رسوم متجر.</p></section>
+<section class="panel">
+<h2>ماذا ستجد داخل التطبيق؟</h2>
+<div class="features">
+<div class="feature"><b>العقارات</b><span>تصفح العقارات المعتمدة المنشورة، وابحث عن الفرص وأرسل استفسارك أو عرضك.</span></div>
+<div class="feature"><b>صوفيا</b><span>المساعد الذكي للاستفسارات عن المعلومات والعقارات المنشورة، وفق حدود الخدمة المتاحة.</span></div>
+<div class="feature"><b>دليل المطورين</b><span>دليل معلوماتي للمطورين وروابط مصادرهم الرسمية.</span></div>
+<div class="feature"><b>الأسواق والمال</b><span>مركز الأسواق والعملات والبيانات المرجعية من المصادر الخارجية.</span></div>
+<div class="feature"><b>شركات المجموعة</b><span>صفحات Royal Egypt Coffee وTransportation لتسجيل الاهتمام، وليست أنظمة حجز أو دفع.</span></div>
+<div class="feature"><b>التواصل والموقع</b><span>الاتصال وواتساب والبريد وخرائط الوصول إلى مقر المجموعة.</span></div>
+</div>
+<div class="notice">التطبيق حاليًا نسخة ويب قابلة للتثبيت (PWA)، وليس ملف APK مستقلًا. هذا الاختيار يحافظ على تطابق الوظائف مع الموقع ويمنع وجود تطبيق قديم بميزات مختلفة.</div>
+<div class="actions"><button class="btn" id="installApp" type="button">تثبيت التطبيق على Android</button><a class="btn secondary" href="/">فتح الموقع</a></div>
+<p class="status" id="installStatus" role="status" aria-live="polite"></p>
+</section>
+<section class="panel" id="manualInstall"><h2>طريقة التثبيت</h2><ol><li>افتح هذه الصفحة في Google Chrome على هاتف Android.</li><li>اضغط «تثبيت التطبيق» إذا ظهر الزر، أو افتح قائمة Chrome ⋮.</li><li>اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</li><li>بعد التثبيت، افتح Royal Egypt من أيقونته على الهاتف.</li></ol><p class="muted">قد تختلف تسمية الخيار حسب إصدار Chrome والجهاز. لا تحتاج إلى تنزيل APK أو السماح بمصدر تثبيت خارجي.</p></section>
+</main>
+<footer class="wrap">Royal Egypt Group · <a href="https://wa.me/201225020980">الدعم عبر واتساب</a> · <a href="mailto:RoyalEgyptgroup0@gmail.com">البريد الإلكتروني</a></footer>
+<script>
+let installPrompt=null;
+const button=document.getElementById("installApp"),status=document.getElementById("installStatus");
+const standalone=()=>window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
+if(standalone()){button.textContent="التطبيق مثبت بالفعل";button.disabled=true;status.textContent="يمكنك فتح التطبيق من الشاشة الرئيسية."}
+window.addEventListener("beforeinstallprompt",event=>{event.preventDefault();installPrompt=event;button.textContent="تثبيت التطبيق الآن"});
+button.addEventListener("click",async()=>{
+ if(standalone()){status.textContent="التطبيق مثبت بالفعل.";return}
+ if(!installPrompt){status.textContent="افتح قائمة Chrome ⋮ ثم اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».";document.getElementById("manualInstall").scrollIntoView({behavior:"smooth"});return}
+ installPrompt.prompt();const choice=await installPrompt.userChoice;status.textContent=choice.outcome==="accepted"?"تم بدء تثبيت التطبيق.":"يمكنك تثبيته لاحقًا من قائمة المتصفح.";installPrompt=null;
+});
+window.addEventListener("appinstalled",()=>{button.textContent="التطبيق مثبت بالفعل";button.disabled=true;status.textContent="تم تثبيت Royal Egypt Group على جهازك."});
+if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/service-worker.js").catch(()=>{}))}
+</script>
+</body></html>

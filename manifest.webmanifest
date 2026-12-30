@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Royal Egypt Group",
+  "short_name": "Royal Egypt",
+  "description": "Royal Egypt Group: real estate opportunities, enquiries, developer directory, markets and company services.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?source=android-app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#090a0b",
+  "theme_color": "#090a0b",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    {
+      "src": "/assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
